@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloti llegó al anexo Los Ángeles con la Gran Caminata — Cloti Vicente | Podemos Perú</title>
+<link rel="icon" type="image/x-icon" href="../imagen/Logo_Podemos_Perú.ico"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14181F;
+    --paper:#F5F6F8;
+    --paper-dim:#E9EDF4;
+    --navy:#0D3C86;
+    --navy-2:#14509E;
+    --gold:#F26E1D;
+    --teal:#2E63B8;
+    --line:#D7DCE6;
+    --line-dark:rgba(246,244,239,0.18);
+    --max:1180px;
+    --max-article:760px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:700;
+    letter-spacing:-0.01em;
+    line-height:1.08;
+  }
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--gold);
+    outline-offset:3px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* ---------- NAV (idéntico al sitio principal) ---------- */
+  header.site{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(246,244,239,0.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    max-width:var(--max); margin:0 auto; padding:18px 28px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .brand{
+    display:flex; align-items:center; gap:10px;
+    font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:1.05rem;
+  }
+  .brand .mark{
+    width:30px; height:30px; border-radius:50%;
+    background:var(--navy);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .brand .mark img{width:100%; height:100%; border-radius:50%;}
+  .nav-links{display:flex; gap:32px; font-size:0.92rem; font-weight:500;}
+  .nav-links a{opacity:0.75; transition:opacity 0.2s;}
+  .nav-links a:hover{opacity:1;}
+  .nav-cta{
+    background:var(--navy); color:var(--paper);
+    padding:10px 20px; border-radius:100px;
+    font-size:0.88rem; font-weight:600;
+    transition:background 0.2s;
+  }
+  .nav-cta:hover{background:var(--navy-2);}
+  .nav-toggle{display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:4px;}
+  .nav-toggle span{width:22px; height:2px; background:var(--ink);}
+  @media(max-width:860px){
+    .nav-links, .nav-cta.desktop{display:none;}
+    .nav-toggle{display:flex;}
+    .mobile-panel{
+      display:none; flex-direction:column; gap:18px;
+      padding:20px 28px 28px; border-top:1px solid var(--line);
+      background:var(--paper);
+    }
+    .mobile-panel.open{display:flex;}
+    .mobile-panel a{font-size:1rem; font-weight:500;}
+  }
+
+  /* ---------- ARTÍCULO ---------- */
+  .article-hero{
+    padding:168px 0 48px;
+  }
+  .back-link{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'IBM Plex Mono',monospace; font-size:0.8rem; letter-spacing:0.04em;
+    color:var(--teal); font-weight:500; margin-bottom:28px;
+  }
+  .article-hero .wrap{max-width:var(--max-article);}
+  .kicker{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; letter-spacing:0.08em;
+    text-transform:uppercase; color:var(--teal); margin-bottom:14px; display:block; font-weight:500;
+  }
+  .article-hero h1{
+    font-size:clamp(2rem, 4.2vw, 3rem);
+  }
+  .article-meta{
+    display:flex; align-items:center; gap:14px; margin-top:22px;
+    font-size:0.88rem; color:#5A5E66;
+  }
+  .article-meta .date{color:var(--teal); font-family:'IBM Plex Mono',monospace;}
+  .article-meta .dot{width:4px; height:4px; border-radius:50%; background:var(--line);}
+
+  .article-cover{
+    max-width:var(--max-article); margin:0 auto; padding:0 28px 8px;
+  }
+  .carousel{
+    position:relative; aspect-ratio:16/9; border-radius:18px; overflow:hidden;
+    background:linear-gradient(160deg, var(--navy), var(--teal));
+  }
+  .carousel-track{
+    display:flex; height:100%; transition:transform 0.5s ease;
+  }
+  .carousel-slide{
+    flex:0 0 100%; height:100%;
+    display:flex; align-items:center; justify-content:center;
+    color:rgba(246,244,239,0.55); font-size:0.85rem;
+    font-family:'IBM Plex Mono',monospace;
+  }
+  .carousel-slide img{width:100%; height:100%; object-fit:cover; display:block;}
+  .carousel-btn{
+    position:absolute; top:50%; transform:translateY(-50%);
+    width:38px; height:38px; border-radius:50%; border:none; cursor:pointer;
+    background:rgba(20,24,31,0.45); color:#fff; font-size:1.1rem;
+    display:flex; align-items:center; justify-content:center;
+    transition:background 0.2s; z-index:2;
+  }
+  .carousel-btn:hover{background:rgba(20,24,31,0.7);}
+  .carousel-prev{left:14px;}
+  .carousel-next{right:14px;}
+  .carousel-dots{
+    position:absolute; bottom:14px; left:0; right:0;
+    display:flex; justify-content:center; gap:8px; z-index:2;
+  }
+  .carousel-dots button{
+    width:8px; height:8px; border-radius:50%; border:none; cursor:pointer;
+    background:rgba(255,255,255,0.5); padding:0; transition:background 0.2s, width 0.2s;
+  }
+  .carousel-dots button.active{background:#fff; width:22px; border-radius:100px;}
+  @media(max-width:600px){
+    .carousel-btn{width:32px; height:32px; font-size:0.95rem;}
+  }
+
+  .article-body{
+    padding:56px 0 96px;
+  }
+  .article-body .wrap{max-width:var(--max-article);}
+  .article-body p{
+    font-size:1.08rem; color:#2C2F36; margin-bottom:22px;
+  }
+  .article-body h2{
+    font-size:1.5rem; margin:40px 0 16px;
+  }
+  .article-body blockquote{
+    border-left:3px solid var(--gold); padding:4px 0 4px 22px;
+    margin:32px 0; font-size:1.15rem; font-family:'Bricolage Grotesque',sans-serif;
+    color:var(--navy);
+  }
+  .article-body figure{margin:32px 0;}
+  .article-body figure img{border-radius:14px;}
+  .article-body figcaption{
+    font-size:0.85rem; color:#6A6E76; margin-top:10px;
+  }
+  .article-tags{
+    display:flex; gap:10px; flex-wrap:wrap; margin-top:44px;
+    padding-top:28px; border-top:1px solid var(--line);
+  }
+  .article-tags span{
+    font-family:'IBM Plex Mono',monospace; font-size:0.75rem; text-transform:uppercase;
+    letter-spacing:0.05em; padding:6px 12px; border-radius:100px; border:1px solid var(--line);
+    color:#5A5E66;
+  }
+
+  .share-cta{
+    background:var(--paper-dim); border-radius:18px; padding:32px;
+    margin-top:48px; display:flex; align-items:center; justify-content:space-between;
+    gap:20px; flex-wrap:wrap;
+  }
+  .share-cta p{font-size:1rem; font-weight:600; color:var(--ink); margin:0;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:12px 22px; border-radius:100px; font-weight:600; font-size:0.9rem;
+    transition:transform 0.15s, background 0.2s;
+  }
+  .btn-primary{background:var(--navy); color:var(--paper);}
+  .btn-primary:hover{background:var(--navy-2); transform:translateY(-1px);}
+
+  /* ---------- FOOTER (idéntico al sitio principal) ---------- */
+  footer{background:var(--navy); color:rgba(246,244,239,0.8); padding:64px 0 32px;}
+  .foot-top{
+    display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; padding-bottom:48px;
+    border-bottom:1px solid var(--line-dark);
+  }
+  @media(max-width:720px){ .foot-top{grid-template-columns:1fr; gap:32px;} }
+  footer h5{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; text-transform:uppercase;
+    letter-spacing:0.08em; color:var(--gold); margin-bottom:16px; font-weight:500;
+  }
+  footer .foot-links{display:flex; flex-direction:column; gap:10px; font-size:0.92rem;}
+  footer .foot-links a{opacity:0.8; transition:opacity 0.2s;}
+  footer .foot-links a:hover{opacity:1;}
+  .foot-brand p{font-size:0.92rem; max-width:36ch; color:rgba(246,244,239,0.65); margin-top:10px;}
+  .foot-bottom{
+    display:flex; justify-content:space-between; align-items:center; padding-top:28px;
+    font-size:0.8rem; color:rgba(246,244,239,0.5); flex-wrap:wrap; gap:12px;
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <nav class="nav">
+    <div class="brand">
+      <span class="mark">
+        <img src="../imagen/Logo_Podemos_Perú.ico" alt="">
+      </span>
+      Cloti Vicente
+    </div>
+    <div class="nav-links">
+      <a href="../campana-municipal.html#propuestas">Propuestas</a>
+      <a href="../campana-municipal.html#distrito">El distrito</a>
+      <a href="../campana-municipal.html#candidato">Sobre Cloti</a>
+      <a href="../campana-municipal.html#regidores">Regidores</a>
+      <a href="../campana-municipal.html#agenda">Agenda</a>
+      <a href="../campana-municipal.html#noticias">Noticias</a>
+    </div>
+
+    <a href="../campana-municipal.html#voluntariado" class="nav-cta desktop">Sumarme</a>
+    <button class="nav-toggle" aria-label="Abrir menú" onclick="document.getElementById('mp').classList.toggle('open')">
+      <span></span><span></span><span></span>
+        <div class="mobile-panel" id="mp">
+          <a href="../campana-municipal.html#propuestas">Propuestas</a>
+          <a href="../campana-municipal.html#distrito">El distrito</a>
+          <a href="../campana-municipal.html#candidato">Sobre Cloti</a>
+          <a href="../campana-municipal.html#regidores">Regidores</a>
+          <a href="../campana-municipal.html#agenda">Agenda</a>
+          <a href="../campana-municipal.html#noticias">Noticias</a>
+          <a href="../campana-municipal.html#voluntariado" class="nav-cta" style="text-align:center;">Sumarme</a>
+        </div>
+    </button>
+  </nav>
+</header>
+
+<!-- ============ CABECERA DEL ARTÍCULO ============ -->
+<section class="article-hero">
+  <div class="wrap">
+    <a href="../campana-municipal.html#noticias" class="back-link">← Volver a Noticias</a>
+    <span class="kicker">Recorridos</span>
+    <h1>Cloti llegó al anexo Los Ángeles con la Gran Caminata</h1>
+    <div class="article-meta">
+      <span class="date mono">02 AGO 2026</span>
+      <span class="dot"></span>
+      <span>Equipo de campaña — Cloti Vicente</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CARRUSEL DE IMÁGENES ============
+     Para añadir o quitar fotos de esta noticia, edita la lista "imagenes"
+     dentro de <script> al final de este archivo. No necesitas tocar nada más:
+     los puntos y el carrusel se generan automáticamente según cuántas imágenes pongas. -->
+<div class="article-cover">
+  <div class="carousel" id="carousel">
+    <div class="carousel-track" id="carouselTrack"></div>
+    <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Imagen anterior">‹</button>
+    <button class="carousel-btn carousel-next" id="carouselNext" aria-label="Imagen siguiente">›</button>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </div>
+</div>
+
+<!-- ============ CUERPO DE LA NOTICIA ============ -->
+<section class="article-body">
+  <div class="wrap">
+    <p>Decenas de vecinos del anexo Los Ángeles se sumaron este 2 de agosto a la Gran Caminata organizada por el equipo de campaña de Clotilde Vicente, candidata a la Alcaldía de Quilmaná por Podemos Perú.</p>
+
+    <p>El recorrido partió desde el Jr. Arequipa (base central partidaria) a las 3:30 p.m. y llegó hasta los puntos más altos del anexo, donde los vecinos expusieron de forma directa sus principales necesidades: abastecimiento de agua constante y mayor presencia de seguridad ciudadana.</p>
+
+    <blockquote>«Cada caminata es una oportunidad para escuchar de cerca lo que necesita cada zona. El plan de gobierno se construye así, caminando junto al vecino.»</blockquote>
+
+    <h2>Compromisos recogidos en la actividad</h2>
+    <p>Durante el recorrido, el equipo técnico tomó nota de los pedidos puntuales de la zona, que se suman al plan de gobierno ya presentado para las alturas de Quilmaná: renovación de la red de agua y una planta de reserva para las zonas con corte programado.</p>
+
+    <p>La actividad se replicará en los próximos meses en otros anexos del distrito como parte del cronograma de campaña.</p>
+
+    <div class="article-tags">
+      <span>Recorridos</span>
+      <span>Los Ángeles</span>
+      <span>Agua</span>
+    </div>
+
+    <div class="share-cta">
+      <p>Súmate a la próxima actividad en tu zona.</p>
+      <a href="../campana-municipal.html#voluntariado" class="btn btn-primary">Quiero ser voluntario</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="brand" style="color:#F6F4EF;">
+          <div class="mark">
+          <img src="../imagen/Logo_Podemos_Perú.ico" alt="">
+          </div>
+          Clotilde Vicente
+        </div>
+        <p>Partido Podemos Perú — Candidata a la Alcaldía del distrito de Quilmaná, Elecciones Regionales y Municipales 2026.</p>
+      </div>
+      <div>
+        <h5>Recorrer</h5>
+        <div class="foot-links">
+          <a href="../campana-municipal.html#propuestas">Plan de Gobierno</a>
+          <a href="../campana-municipal.html#distrito">El distrito</a>
+          <a href="../campana-municipal.html#candidato">Sobre Cloti</a>
+          <a href="../campana-municipal.html#agenda">Agenda</a>
+          <a href="../campana-municipal.html#noticias">Noticias</a>
+        </div>
+      </div>
+      <div>
+        <h5>Contacto</h5>
+        <div class="foot-links">
+          <a href="mailto:contactoquilmana@podemosperu.pe">contactoquilmana@podemosperu.pe</a>
+          <a href="tel:+51999999999">+51 999 999 999</a>
+          <a target="_blank" href="https://www.facebook.com/p/Cloti-Vicente-61566122251941/">Facebook</a>
+          <a target="_blank" href="https://www.tiktok.com/@cloti.vicente?_r=1&_t=ZS-98plOi9hTID">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Podemos Perú · Quilmaná</span>
+      <span>Diseño de campaña — Equipo Técnico Sistemas e Informática</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.mobile-panel a').forEach(a=>{
+    a.addEventListener('click', ()=>document.getElementById('mp').classList.remove('open'));
+  });
+</script>
+
+<script>
+  /* ============ CARRUSEL DE IMÁGENES ============
+     Añade o quita fotos de esta noticia editando esta lista.
+     Ruta relativa desde esta página (carpeta noticias/), por ejemplo:
+     '../imagen/noticias/noticia-01/foto-1.jpg' */
+  const imagenes = [
+    { src: '../imagen/noticias/noticia-01/foto-1.jpg', alt: 'Caminata en el anexo Los Ángeles - foto 1' },
+    { src: '../imagen/noticias/noticia-01/foto-2.jpg', alt: 'Caminata en el anexo Los Ángeles - foto 2' },
+    { src: '../imagen/noticias/noticia-01/foto-3.jpg', alt: 'Caminata en el anexo Los Ángeles - foto 3' }
+  ];
+
+  const intervaloAutoplay = 4000; // milisegundos entre cada cambio automático
+
+  const track = document.getElementById('carouselTrack');
+  const dotsWrap = document.getElementById('carouselDots');
+  const btnPrev = document.getElementById('carouselPrev');
+  const btnNext = document.getElementById('carouselNext');
+  const carousel = document.getElementById('carousel');
+
+  let indiceActual = 0;
+  let timerAutoplay = null;
+
+  imagenes.forEach((img, i) => {
+    const slide = document.createElement('div');
+    slide.className = 'carousel-slide';
+    slide.innerHTML = `<img src="${img.src}" alt="${img.alt}" onerror="this.closest('.carousel-slide').innerHTML='Imagen ${i+1} de ${imagenes.length}'">`;
+    track.appendChild(slide);
+
+    const dot = document.createElement('button');
+    if(i === 0) dot.classList.add('active');
+    dot.setAttribute('aria-label', `Ir a la imagen ${i+1}`);
+    dot.addEventListener('click', () => irA(i));
+    dotsWrap.appendChild(dot);
+  });
+
+  function irA(i){
+    indiceActual = (i + imagenes.length) % imagenes.length;
+    track.style.transform = `translateX(-${indiceActual * 100}%)`;
+    dotsWrap.querySelectorAll('button').forEach((d, di) => d.classList.toggle('active', di === indiceActual));
+  }
+
+  function siguiente(){ irA(indiceActual + 1); }
+  function anterior(){ irA(indiceActual - 1); }
+
+  function iniciarAutoplay(){
+    detenerAutoplay();
+    if(imagenes.length > 1) timerAutoplay = setInterval(siguiente, intervaloAutoplay);
+  }
+  function detenerAutoplay(){ if(timerAutoplay) clearInterval(timerAutoplay); }
+
+  btnNext.addEventListener('click', () => { siguiente(); iniciarAutoplay(); });
+  btnPrev.addEventListener('click', () => { anterior(); iniciarAutoplay(); });
+
+  // Pausar el autoplay al pasar el mouse (desktop)
+  carousel.addEventListener('mouseenter', detenerAutoplay);
+  carousel.addEventListener('mouseleave', iniciarAutoplay);
+
+  // Soporte de deslizar con el dedo (swipe) en celular
+  let touchStartX = 0;
+  carousel.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; detenerAutoplay(); }, {passive:true});
+  carousel.addEventListener('touchend', e => {
+    const diff = e.changedTouches[0].clientX - touchStartX;
+    if(diff > 40) anterior();
+    else if(diff < -40) siguiente();
+    iniciarAutoplay();
+  }, {passive:true});
+
+  if(imagenes.length > 1){
+    iniciarAutoplay();
+  } else {
+    btnPrev.style.display = 'none';
+    btnNext.style.display = 'none';
+  }
+</script>
+
+</body>
+</html>

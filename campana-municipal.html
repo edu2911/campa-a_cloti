@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloti Vicente — Alcalde de Quilmaná | Podemos Perú</title>
+<link rel="icon" type="image/x-icon" href="imagen/Logo_Podemos_Perú.ico"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14181F;
+    --paper:#F5F6F8;
+    --paper-dim:#E9EDF4;
+    --navy:#0D3C86;
+    --navy-2:#14509E;
+    --gold:#F26E1D;
+    --teal:#2E63B8;
+    --line:#D7DCE6;
+    --line-dark:rgba(246,244,239,0.18);
+    --max:1180px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:700;
+    letter-spacing:-0.01em;
+    line-height:1.05;
+  }
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+  section{padding:112px 0;}
+  @media(max-width:720px){ section{padding:72px 0;} }
+
+  /* focus visibility */
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--gold);
+    outline-offset:3px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* ---------- NAV ---------- */
+  header.site{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(246,244,239,0.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    max-width:var(--max); margin:0 auto; padding:18px 28px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .brand{
+    display:flex; align-items:center; gap:10px;
+    font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:1.05rem;
+  }
+  .brand .mark{
+    width:30px; height:30px; border-radius:50%;
+    background:var(--navy);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .brand .mark svg{width:16px; height:16px;}
+  .nav-links{display:flex; gap:32px; font-size:0.92rem; font-weight:500;}
+  .nav-links a{opacity:0.75; transition:opacity 0.2s;}
+  .nav-links a:hover{opacity:1;}
+  .nav-cta{
+    background:var(--navy); color:var(--paper);
+    padding:10px 20px; border-radius:100px;
+    font-size:0.88rem; font-weight:600;
+    transition:background 0.2s;
+  }
+  .nav-cta:hover{background:var(--navy-2);}
+  .nav-toggle{display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:4px;}
+  .nav-toggle span{width:22px; height:2px; background:var(--ink);}
+  @media(max-width:860px){
+    .nav-links, .nav-cta.desktop{display:none;}
+    .nav-toggle{display:flex;}
+    .mobile-panel{
+      display:none; flex-direction:column; gap:18px;
+      padding:20px 28px 28px; border-top:1px solid var(--line);
+      background:var(--paper);
+    }
+    .mobile-panel.open{display:flex;}
+    .mobile-panel a{font-size:1rem; font-weight:500;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding-top:180px; padding-bottom:0;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero .wrap{
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px; align-items:end;
+  }
+  @media(max-width:900px){ .hero .wrap{grid-template-columns:1fr;} }
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace; font-size:0.8rem; letter-spacing:0.08em;
+    text-transform:uppercase; color:var(--teal); font-weight:500;
+    display:flex; align-items:center; gap:10px; margin-bottom:20px;
+  }
+  .eyebrow::before{content:''; width:22px; height:1px; background:var(--teal);}
+  .hero h1{
+    font-size:clamp(2.6rem, 6vw, 4.6rem);
+    max-width:11ch;
+  }
+  .hero h1 em{
+    font-style:normal; color:var(--teal);
+  }
+  .hero-sub{
+    margin-top:28px; font-size:1.15rem; max-width:44ch; color:#3B3F47;
+  }
+  .hero-actions{display:flex; gap:14px; margin-top:38px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:14px 26px; border-radius:100px; font-weight:600; font-size:0.95rem;
+    transition:transform 0.15s, background 0.2s;
+  }
+  .btn-primary{background:var(--navy); color:var(--paper);}
+  .btn-primary:hover{background:var(--navy-2); transform:translateY(-1px);}
+  .btn-ghost{border:1.5px solid var(--ink); color:var(--ink);}
+  .btn-ghost:hover{background:var(--ink); color:var(--paper);}
+
+  .hero-figure{
+    position:relative;
+    padding-bottom:40px;
+  }
+  .skyline{width:100%; height:auto;}
+  .hero-stats{
+    display:flex; gap:28px; margin-top:24px; padding-top:24px; border-top:1px solid var(--line);
+  }
+  .hero-stats div b{
+    display:block; font-family:'Bricolage Grotesque',sans-serif; font-size:1.6rem;
+  }
+  .hero-stats div span{
+    font-size:0.8rem; color:#5A5E66;
+  }
+
+  /* ---------- SECTION HEADS ---------- */
+  .section-head{
+    display:flex; justify-content:space-between; align-items:flex-end; gap:24px;
+    margin-bottom:56px; flex-wrap:wrap;
+  }
+  .section-head h2{font-size:clamp(1.9rem, 3.4vw, 2.6rem); max-width:16ch;}
+  .section-head p{max-width:38ch; color:#4A4E56; font-size:1rem;}
+  .kicker{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; letter-spacing:0.08em;
+    text-transform:uppercase; color:var(--teal); margin-bottom:14px; display:block; font-weight:500;
+  }
+
+  /* ---------- PROPUESTAS ---------- */
+  .propuestas{background:var(--navy); color:var(--paper);}
+  .propuestas .kicker{color:var(--gold);}
+  .propuestas .section-head p{color:rgba(246,244,239,0.7);}
+  .prop-grid{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:1px;
+    background:var(--line-dark);
+    border:1px solid var(--line-dark);
+  }
+  @media(max-width:860px){ .prop-grid{grid-template-columns:repeat(2,1fr);} }
+  @media(max-width:600px){ .prop-grid{grid-template-columns:1fr;} }
+  .prop-card{
+    background:var(--navy); padding:36px 30px; min-height:230px;
+    display:flex; flex-direction:column; gap:18px;
+  }
+  .prop-icon{
+    width:38px; height:38px; border-radius:9px; background:rgba(201,162,39,0.15);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .prop-icon svg{width:20px; height:20px; stroke:var(--gold);}
+  .prop-card h3{font-size:1.15rem; font-weight:600;}
+  .prop-card p{font-size:0.92rem; color:rgba(246,244,239,0.68);}
+
+  /* ---------- MAPA / SIGNATURE ---------- */
+  .mapa-section .section-head{margin-bottom:40px;}
+  .map-wrap{
+    display:grid; grid-template-columns:1.3fr 0.7fr; gap:0;
+    border:1px solid var(--line); border-radius:18px; overflow:hidden;
+  }
+  @media(max-width:860px){ .map-wrap{grid-template-columns:1fr;} }
+  .map-canvas{
+    position:relative; background:var(--paper-dim); padding:32px;
+    min-height:420px;
+  }
+  .map-canvas svg{width:100%; height:auto;}
+  .pin{cursor:pointer;}
+  .pin circle{fill:var(--teal); transition:r 0.2s;}
+  .pin:hover circle, .pin.active circle{fill:var(--gold);}
+  .pin-label{
+    font-family:'IBM Plex Mono',monospace; font-size:9px; fill:var(--ink); opacity:0;
+    transition:opacity 0.2s;
+  }
+  .pin:hover .pin-label, .pin.active .pin-label{opacity:1;}
+  .map-list{
+    background:var(--navy); color:var(--paper); padding:32px 28px;
+    display:flex; flex-direction:column;
+  }
+  .map-item{
+    padding:16px 0; border-bottom:1px solid var(--line-dark);
+    cursor:pointer; opacity:0.55; transition:opacity 0.2s;
+  }
+  .map-item:last-child{border-bottom:none;}
+  .map-item.active, .map-item:hover{opacity:1;}
+  .map-item .num{font-family:'IBM Plex Mono',monospace; font-size:0.75rem; color:var(--gold);}
+  .map-item h4{font-size:1rem; font-weight:600; margin-top:4px;}
+  .map-item p{font-size:0.85rem; color:rgba(246,244,239,0.65); margin-top:6px; display:none;}
+  .map-item.active p{display:block;}
+
+  /* ---------- CANDIDATO ---------- */
+  .candidato .wrap{
+    display:grid; grid-template-columns:0.85fr 1.15fr; gap:64px; align-items:center;
+  }
+  @media(max-width:900px){ .candidato .wrap{grid-template-columns:1fr;} }
+  .portrait{
+    aspect-ratio:4/5; border-radius:20px; background:linear-gradient(160deg, var(--navy), var(--teal));
+    position:relative; overflow:hidden;
+  }
+  .portrait svg{position:absolute; inset:0; width:100%; height:100%;}
+  .portrait img{
+    position:absolute; inset:0;
+    width:100%; height:100%;
+    object-fit:contain;
+    object-position:center;
+  }
+  .candidato-copy p{color:#3B3F47; margin-bottom:18px; font-size:1.02rem;}
+  .candidato-copy p:last-child{margin-bottom:0;}
+  .signature-line{
+    margin-top:28px; font-family:'Bricolage Grotesque',sans-serif; font-style:normal;
+    font-size:1.4rem; color:var(--navy);
+  }
+
+  /* ---------- REGIDORES ---------- */
+  .regidores-list{border-top:1px solid var(--line);}
+  .regidor-row{
+    display:grid; grid-template-columns:64px 1fr auto; gap:24px; align-items:center;
+    padding:22px 0; border-bottom:1px solid var(--line);
+  }
+  .r-avatar{
+    width:64px; height:64px; border-radius:50%; overflow:hidden; position:relative;
+    background:linear-gradient(160deg, var(--navy), var(--teal));
+    flex-shrink:0;
+  }
+  .r-avatar img{
+    width:100%; height:100%; object-fit:cover; object-position:center top;
+    display:block;
+  }
+  .r-num-badge{
+    position:absolute; bottom:-2px; right:-2px;
+    width:22px; height:22px; border-radius:50%;
+    background:var(--gold); color:#fff;
+    font-size:0.66rem; font-weight:600; letter-spacing:0;
+    display:flex; align-items:center; justify-content:center;
+    border:2px solid var(--paper);
+  }
+  .regidor-row.accesitario .r-num-badge{background:var(--navy);}
+  .r-info h4{font-size:1.15rem; font-weight:600;}
+  .r-role{font-size:0.88rem; color:#5A5E66; margin-top:3px; display:block;}
+  .r-tag{
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.06em;
+    padding:6px 12px; border-radius:100px; border:1px solid var(--line); color:#5A5E66; white-space:nowrap;
+  }
+  .regidor-row.accesitario .r-tag{border-color:var(--gold); color:var(--gold);}
+  @media(max-width:640px){
+    .regidor-row{grid-template-columns:52px 1fr; gap:14px;}
+    .r-avatar{width:52px; height:52px;}
+    .r-num-badge{width:18px; height:18px; font-size:0.58rem;}
+    .r-tag{grid-column:2; justify-self:start; margin-top:8px;}
+  }
+
+  /* ---------- AGENDA ---------- */
+  .agenda-list{border-top:1px solid var(--line);}
+  .agenda-item{
+    display:grid; grid-template-columns:140px 1fr auto; gap:24px; align-items:center;
+    padding:26px 0; border-bottom:1px solid var(--line);
+  }
+  @media(max-width:640px){
+    .agenda-item{grid-template-columns:1fr; gap:6px;}
+  }
+  .agenda-item .date{font-family:'IBM Plex Mono',monospace; font-size:0.85rem; color:var(--teal);}
+  .agenda-item h4{font-size:1.1rem; font-weight:600;}
+  .agenda-item .place{font-size:0.85rem; color:#6A6E76; margin-top:2px;}
+  .agenda-item .go{font-size:0.85rem; font-weight:600; color:var(--navy); white-space:nowrap;}
+
+  /* ---------- NOTICIAS ---------- */
+  .noticias{background:var(--paper-dim);}
+  .noticias-carousel{position:relative;}
+  .noticias-arrows{display:flex; gap:10px; flex-shrink:0;}
+  .noticias-nav-btn{
+    width:44px; height:44px; border-radius:50%; flex-shrink:0;
+    border:1.5px solid var(--line); background:var(--paper); cursor:pointer;
+    display:flex; align-items:center; justify-content:center; font-size:1.15rem;
+    color:var(--navy); transition:background 0.2s, color 0.2s, border-color 0.2s;
+  }
+  .noticias-nav-btn:hover{background:var(--navy); color:var(--paper); border-color:var(--navy);}
+  .noticias-nav-btn:disabled{opacity:0.35; cursor:default; pointer-events:none;}
+  .noticias-track{
+    display:flex; gap:24px; overflow-x:auto; scroll-behavior:smooth;
+    scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch;
+    padding-bottom:6px; cursor:grab; scrollbar-width:none;
+  }
+  .noticias-track.dragging{cursor:grabbing; scroll-snap-type:none;}
+  .noticias-track::-webkit-scrollbar{display:none;}
+  .noticia-card{
+    background:var(--paper); border:1px solid var(--line); border-radius:16px;
+    padding:26px 24px; display:flex; flex-direction:column; gap:14px;
+    transition:transform 0.2s, box-shadow 0.2s;
+    flex:0 0 calc((100% - 48px)/3); scroll-snap-align:start;
+  }
+  @media(max-width:860px){ .noticia-card{flex:0 0 calc((100% - 24px)/2);} }
+  @media(max-width:600px){ .noticia-card{flex:0 0 88%;} }
+  .noticia-card:hover{transform:translateY(-3px); box-shadow:0 10px 26px rgba(20,24,31,0.08);}
+  .noticia-card img{width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:10px; pointer-events:none; -webkit-user-drag:none;}
+  .noticia-date{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; letter-spacing:0.04em;
+    color:var(--teal); font-weight:500;
+  }
+  .noticia-card h3{font-size:1.12rem; font-weight:600; line-height:1.3;}
+  .noticia-card p{font-size:0.92rem; color:#4A4E56;}
+  .noticia-link{
+    margin-top:auto; font-size:0.86rem; font-weight:600; color:var(--navy);
+    display:inline-flex; align-items:center; gap:6px;
+  }
+  .noticias-dots{display:flex; justify-content:center; gap:8px; margin-top:26px;}
+  .noticias-dots button{
+    width:8px; height:8px; border-radius:50%; border:none; cursor:pointer;
+    background:var(--line); padding:0; transition:background 0.2s, width 0.2s;
+  }
+  .noticias-dots button.active{background:var(--navy); width:22px; border-radius:100px;}
+
+  /* ---------- VOLUNTARIADO / CTA ---------- */
+  .cta-band{
+    background:yellow; color:var(--navy);
+    text-align:center; padding:96px 0;
+  }
+  .cta-band h2{font-size:clamp(2rem,4.5vw,3.2rem); max-width:20ch; margin:0 auto 20px;}
+  .cta-band p{max-width:46ch; margin:0 auto 34px; font-size:1.05rem; color:rgba(13,60,134,0.8);}
+  .cta-band .btn-primary{background:var(--navy);}
+  .cta-band .btn-primary:hover{background:var(--navy-2);}
+
+  .vol-form{
+    max-width:520px; margin:0 auto; background:var(--paper);
+    border-radius:22px; padding:38px 34px; text-align:left;
+    box-shadow:0 18px 40px rgba(13,60,134,0.15);
+  }
+  .vol-form .field{margin-bottom:18px;}
+  .vol-form label{
+    display:block; font-family:'IBM Plex Mono',monospace; font-size:0.72rem;
+    text-transform:uppercase; letter-spacing:0.06em; color:var(--teal);
+    font-weight:500; margin-bottom:8px;
+  }
+  .vol-form input, .vol-form select{
+    width:100%; padding:13px 16px; border:1.5px solid var(--line);
+    border-radius:12px; font-family:'Inter',sans-serif; font-size:0.95rem;
+    color:var(--ink); background:var(--paper); transition:border-color 0.2s;
+  }
+  .vol-form input:focus, .vol-form select:focus{
+    outline:none; border-color:var(--teal);
+  }
+  .vol-form select{appearance:none; cursor:pointer;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%235A5E66' stroke-width='2' fill='none' fill-rule='evenodd'/%3E%3C/svg%3E");
+    background-repeat:no-repeat; background-position:right 16px center;
+  }
+  .vol-form .btn{width:100%; justify-content:center; margin-top:6px; border:none; cursor:pointer;}
+  .vol-form .vol-note{
+    font-size:0.78rem; color:#7A7E86; margin-top:14px; text-align:center;
+  }
+
+  @media(max-width:600px){
+    .vol-form{padding:30px 22px; border-radius:18px;}
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--navy); color:rgba(246,244,239,0.8); padding:64px 0 32px;}
+  .foot-top{
+    display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; padding-bottom:48px;
+    border-bottom:1px solid var(--line-dark);
+  }
+  @media(max-width:720px){ .foot-top{grid-template-columns:1fr; gap:32px;} }
+  footer h5{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; text-transform:uppercase;
+    letter-spacing:0.08em; color:yellow; margin-bottom:16px; font-weight:500;
+  }
+  footer .foot-links{display:flex; flex-direction:column; gap:10px; font-size:0.92rem;}
+  footer .foot-links a{opacity:0.8; transition:opacity 0.2s;}
+  footer .foot-links a:hover{opacity:1;}
+  .foot-brand p{font-size:0.92rem; max-width:36ch; color:rgba(246,244,239,0.65); margin-top:10px;}
+  .foot-bottom{
+    display:flex; justify-content:space-between; align-items:center; padding-top:28px;
+    font-size:0.8rem; color:rgba(246,244,239,0.5); flex-wrap:wrap; gap:12px;
+  }
+
+  /* reveal on scroll */
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity 0.6s ease, transform 0.6s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  /* ---------- PANTALLA DE CARGA ---------- */
+  body:not(.loaded){overflow:hidden;}
+  #preloader{
+    position:fixed; inset:0; z-index:9999;
+    background:var(--navy); color:var(--paper);
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:20px;
+    transition:opacity 0.6s ease, visibility 0.6s ease;
+  }
+  #preloader.hide{opacity:0; visibility:hidden; pointer-events:none;}
+  .preloader-mark{
+    width:56px; height:56px; border-radius:50%; overflow:hidden;
+    background:rgba(246,244,239,0.08); display:flex; align-items:center; justify-content:center;
+    animation:pulse 1.6s ease-in-out infinite;
+  }
+  .preloader-mark img{width:100%; height:100%; border-radius:50%;}
+  .preloader-brand{font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:1.1rem; letter-spacing:-0.01em;}
+  .preloader-bar{width:160px; height:3px; border-radius:100px; background:rgba(246,244,239,0.15); overflow:hidden; position:relative;}
+  .preloader-bar::after{
+    content:''; position:absolute; top:0; left:0; width:40%; height:100%;
+    background:var(--gold); border-radius:100px;
+    animation:ptrack 1.15s ease-in-out infinite;
+  }
+  .preloader-caption{
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; letter-spacing:0.08em;
+    text-transform:uppercase; color:rgba(246,244,239,0.55);
+  }
+  @keyframes pulse{
+    0%, 100%{transform:scale(1); opacity:1;}
+    50%{transform:scale(1.08); opacity:0.8;}
+  }
+  @keyframes ptrack{
+    0%{left:-40%;}
+    50%{left:100%;}
+    100%{left:-40%;}
+  }
+
+  /* ---------- INTRODUCCIÓN DEL HERO ---------- */
+  .hero-intro{opacity:0; transform:translateY(26px); transition:opacity 0.8s ease, transform 0.8s ease;}
+  .hero-intro.delay-2{transition-delay:0.15s;}
+  body.loaded .hero-intro{opacity:1; transform:translateY(0);}
+</style>
+<noscript><style>#preloader{display:none;}</style></noscript>
+</head>
+<body>
+
+<div id="preloader">
+  <div class="preloader-mark"><img src="imagen/Logo_Podemos_Perú.ico" alt=""></div>
+  <span class="preloader-brand">Cloti Vicente</span>
+  <div class="preloader-bar"></div>
+  <span class="preloader-caption mono">Cargando…</span>
+</div>
+
+<header class="site">
+  <nav class="nav">
+    <div class="brand">
+      <span class="mark">
+        <!--<svg viewBox="0 0 24 24" fill="none" stroke="#F6F4EF" stroke-width="2"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>-->
+        <img src="imagen/Logo_Podemos_Perú.ico" alt="">
+      </span>
+      <a href="#principal">Cloti Vicente</a>
+    </div>
+    <div class="nav-links">
+      <a href="#propuestas">Propuestas</a>
+      <a href="#distrito">El distrito</a>
+      <a href="#candidato">Sobre Cloti</a>
+      <a href="#regidores">Regidores</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#noticias">Noticias</a>
+    </div>
+    
+    <a href="#voluntariado" class="nav-cta desktop">Sumarme</a>
+    <button class="nav-toggle" aria-label="Abrir menú" onclick="document.getElementById('mp').classList.toggle('open')">
+      <span></span><span></span><span></span>
+        <div class="mobile-panel" id="mp">
+          <a href="#propuestas">Propuestas</a>
+          <a href="#distrito">El distrito</a>
+          <a href="#candidato">Sobre Cloti</a>
+          <a href="#regidores">Regidores</a>
+          <a href="#agenda">Agenda</a>
+          <a href="#noticias">Noticias</a>
+          <a href="#voluntariado" class="nav-cta" style="text-align:center;">Sumarme</a>
+        </div>
+    </button>
+  </nav>
+
+</header>
+
+<section class="hero" id="principal">
+  <div class="wrap">
+    <div class="hero-intro">
+      <span class="eyebrow">Elecciones Regionales y Municipales 2026 · Quilmaná</span>
+      <h1>Quilmaná se cuida <em>calle por calle.</em></h1>
+      <p class="hero-sub">Un plan de gobierno construido por los mismos vecinos, para resolver lo que todos los días le complica la vida al vecino: agua, seguridad, pistas y limpieza.</p>
+      <div class="hero-actions">
+        <a href="#propuestas" class="btn btn-primary">Ver el plan de gobierno</a>
+        <a href="#voluntariado" class="btn btn-ghost">Ser voluntario</a>
+      </div>
+    </div>
+    <div class="hero-figure hero-intro delay-2">
+      <svg class="skyline" viewBox="0 0 480 260" fill="none">
+        <rect x="0" y="180" width="480" height="80" fill="#EFEBE1"/>
+        <rect x="20" y="120" width="46" height="60" fill="#0D3C86"/>
+        <rect x="76" y="90" width="38" height="90" fill="#14509E"/>
+        <rect x="124" y="140" width="30" height="40" fill="#0D3C86"/>
+        <polygon points="160,140 190,90 220,140" fill="#F26E1D"/>
+        <rect x="190" y="140" width="0" height="0"/>
+        <rect x="230" y="60" width="50" height="120" fill="#14509E"/>
+        <rect x="290" y="110" width="34" height="70" fill="#0D3C86"/>
+        <rect x="334" y="95" width="40" height="85" fill="#14509E"/>
+        <rect x="384" y="130" width="60" height="50" fill="#0D3C86"/>
+        <g stroke="#F26E1D" stroke-width="2">
+          <line x1="0" y1="180" x2="480" y2="180"/>
+        </g>
+        <g fill="#F26E1D">
+          <circle cx="43" cy="150" r="3"/>
+          <circle cx="255" cy="90" r="3"/>
+          <circle cx="404" cy="150" r="3"/>
+        </g>
+      </svg>
+      <div class="hero-stats">
+        <div><b>04</b><span>Centros poblados urbanos</span></div>
+        <div><b>08</b><span>Centros poblados rurales</span></div>
+        <div><b>+50</b><span>propuestas priorizadas</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="propuestas" id="propuestas">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="kicker">Plan de gobierno</span>
+        <h2>Cinco frentes, un solo criterio: lo urgente primero.</h2>
+      </div>
+      <p>Cada propuesta responde a un problema identificado en los cabildos vecinales de 2025 y 2026, no a una idea de escritorio.</p>
+    </div>
+    <div class="prop-grid">
+      <div class="prop-card reveal">
+        <div class="prop-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 2C8 7 5 10.5 5 14a7 7 0 0014 0c0-3.5-3-7-7-12z"/></svg></div>
+        <h3>Agua todos los días</h3>
+        <p>Renovación de la red en las 6 zonas con corte programado y planta de reserva para las alturas de Quilmaná.</p>
+      </div>
+      <div class="prop-card reveal">
+        <div class="prop-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z"/></svg></div>
+        <h3>Serenazgo por cuadrante</h3>
+        <p>Más 120 cámaras nuevas, botón de pánico vecinal y un serenazgo asignado a su cuadra, no a todo el distrito.</p>
+      </div>
+      <div class="prop-card reveal">
+        <div class="prop-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10l8-6 8 6v10M9 20v-6h6v6"/></svg></div>
+        <h3>Pistas y veredas</h3>
+        <p>Plan de pavimentacion (semestral o anual) y veredas accesibles en todas las avenidas y jirones con más reportes vecinales.</p>
+      </div>
+      <div class="prop-card reveal">
+        <div class="prop-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M3 7h18M6 7v13h12V7M9 7V4h6v3"/></svg></div>
+        <h3>Limpieza real</h3>
+        <p>Recojo diario en zonas urbanas y rurales, contenedores fijos en los puntos críticos y fin del recojo informal.</p>
+      </div>
+      <div class="prop-card reveal">
+        <div class="prop-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 20V10M6 20v-6M18 20V6"/></svg></div>
+        <h3>Mercado y comercio</h3>
+        <p>Formalización acompañada para los comerciantes ambulantes y remodelación del mercado municipal sin cerrarlo.</p>
+      </div>
+      <div class="prop-card reveal">
+        <div class="prop-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg></div>
+        <h3>Vaso de leche al día</h3>
+        <p>Presupuesto ejecutado al 100% en los 3 primeros meses</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mapa-section" id="distrito">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="kicker">El distrito, punto por punto</span>
+        <h2>Nueve zonas, nueve compromisos concretos.</h2>
+      </div>
+      <p>Toca un punto del mapa o un compromiso de la lista para ver el detalle de esa zona.</p>
+    </div>
+    <div class="map-wrap reveal">
+      <div class="map-canvas">
+        <svg viewBox="0 0 400 320" id="mapSvg">
+          <path d="M30 60 L370 40 L360 180 L300 280 L120 300 L20 220 Z" fill="none" stroke="#C6C0AE" stroke-width="1.5"/>
+          <g class="pin" data-i="0"><circle cx="90" cy="90" r="6"/><text class="pin-label" x="100" y="88">Alturas</text></g>
+          <g class="pin" data-i="1"><circle cx="220" cy="70" r="6"/><text class="pin-label" x="230" y="68">Centro</text></g>
+          <g class="pin" data-i="2"><circle cx="320" cy="110" r="6"/><text class="pin-label" x="290" y="100">Industrial</text></g>
+          <g class="pin" data-i="3"><circle cx="80" cy="180" r="6"/><text class="pin-label" x="90" y="178">Ribera</text></g>
+          <g class="pin" data-i="4"><circle cx="200" cy="170" r="6"/><text class="pin-label" x="210" y="168">Mercado</text></g>
+          <g class="pin" data-i="5"><circle cx="310" cy="200" r="6"/><text class="pin-label" x="280" y="215">Terrazas</text></g>
+          <g class="pin" data-i="6"><circle cx="140" cy="240" r="6"/><text class="pin-label" x="150" y="238">Sur</text></g>
+          <g class="pin" data-i="7"><circle cx="250" cy="250" r="6"/><text class="pin-label" x="260" y="248">Parque</text></g>
+          <g class="pin" data-i="8"><circle cx="170" cy="140" r="6"/><text class="pin-label" x="120" y="130">Atencion Medica</text></g>
+        </svg>
+      </div>
+      <div class="map-list" id="mapList">
+        <div class="map-item active" data-i="0">
+          <span class="num">Zona 01</span>
+          <h4>Alturas de Quilmaná</h4>
+          <p>Planta de reserva de agua y nueva ruta de serenazgo motorizado para las partes altas.</p>
+        </div>
+        <div class="map-item" data-i="1">
+          <span class="num">Zona 02</span>
+          <h4>Centro culturales</h4>
+          <p>Mejoramiento del ingreso de cada centro cultural del distrito asi como el apoyo necesario para la buena atención.</p>
+        </div>
+        <div class="map-item" data-i="2">
+          <span class="num">Zona 03</span>
+          <h4>Parque Industrial</h4>
+          <p>Formalización de rutas de carga pesada fuera de horario escolar y en cualquier horario.</p>
+        </div>
+        <div class="map-item" data-i="3">
+          <span class="num">Zona 04</span>
+          <h4>Ribera</h4>
+          <p>Defensa ribereña definitiva antes de la próxima temporada de lluvias como el caso del rio seco enttre otras zonas propensas.</p>
+        </div>
+        <div class="map-item" data-i="4">
+          <span class="num">Zona 05</span>
+          <h4>Mercado municipal</h4>
+          <p>Remodelación por etapas y formalización de más de 100 comerciantes ambulantes.</p>
+        </div>
+        <div class="map-item" data-i="5">
+          <span class="num">Zona 06</span>
+          <h4>Limpieza pública</h4>
+          <p>Contenedores fijos de residuos en úntos estrategicos y recojo diario en horario comercial y horario planificado.</p>
+        </div>
+        <div class="map-item" data-i="6">
+          <span class="num">Casco urbano y rural</span>
+          <h4>Pavimentacion y recapeo</h4>
+          <p>Pavimentacion prioritario de las avenidas mas concurridas en cada anexo y centro del distrito, y recapeo de la entrada principal y la carretera a Puerto Fiel.</p>
+        </div>
+        <div class="map-item" data-i="7">
+          <span class="num">Zona 08</span>
+          <h4>Un parque metropolitano</h4>
+          <p>Iluminación LED completa y cámaras con central de monitoreo 24/7.</p>
+        </div>
+        <div class="map-item" data-i="8">
+          <span class="num">Zona 09</span>
+          <h4>Centro de Atencion de Primeros Auxilios</h4>
+          <p>Se hará las gestiones para que cada anexo que no cuente con un centro médico, tenga un Centro de Atención de Primeros Auxilios.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="candidato" id="candidato">
+  <div class="wrap">
+    <div class="portrait reveal">
+      <img src="../pagina/imagen/cloty.jpeg" alt="">
+      <!--<svg viewBox="0 0 300 375" preserveAspectRatio="xMidYMax slice">
+        <circle cx="150" cy="150" r="65" fill="rgba(246,244,239,0.15)"/>
+        <path d="M60 375 C60 280 100 240 150 240 C200 240 240 280 240 375 Z" fill="rgba(246,244,239,0.15)"/>
+      </svg>-->
+    </div>
+    <div class="candidato-copy reveal">
+      <span class="kicker">Sobre Cloti</span>
+      <h2 style="margin-bottom:22px; font-size:2.2rem;">Más de 15 años trabajando en Quilmana, no llegando en campaña.</h2>
+      <p>Quilmaneña nata, trabajadora, dedicada a la salud de los quilmaneños. Fue regidora entre 2019 y 2022.</p>
+      <p>«Podemos Peru» nació de los cabildos, no de una encuestadora: cada propuesta de este plan nace de una necesidad que nuestros mismos conciudadanos nos comentan.</p>
+      <p class="signature-line">— Clotilde Vicente</p>
+    </div>
+  </div>
+</section>
+
+<section id="regidores">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="kicker">Lista de candidatos a Regidores</span>
+        <h2>El equipo que va con Cloti al concejo municipal</h2>
+      </div>
+      <p>Seis regidores titulares y un accesitario, elegidos por su trabajo previo en el distrito, no por cuota política.</p>
+    </div>
+    <div class="regidores-list reveal">
+      <div class="regidor-row">
+        <div class="r-avatar">
+          <img src="imagen/regidores/regidor-01.jpeg" alt="Edwin Eduardo Contreras Perez" onerror="this.style.display='none'">
+          <span class="r-num-badge mono">01</span>
+        </div>
+        <div class="r-info">
+          <h4>Edwin Eduardo Contreras Perez</h4>
+          <span class="r-role">Ganadero y agricultor — vecino del anexo de Roldan</span>
+        </div>
+        <span class="r-tag">Titular</span>
+      </div>
+      <div class="regidor-row">
+        <div class="r-avatar">
+          <img src="imagen/regidores/regidor-02.jpeg" alt="Anny Liz Hernandez Arias" onerror="this.style.display='none'">
+          <span class="r-num-badge mono">02</span>
+        </div>
+        <div class="r-info">
+          <h4>Anny Liz Hernandez Arias</h4>
+          <span class="r-role">Lic. Veterinaria — vecina del anexo Los Angeles</span>
+        </div>
+        <span class="r-tag">Titular</span>
+      </div>
+      <div class="regidor-row">
+        <div class="r-avatar">
+          <img src="imagen/regidores/regidor-03.jpeg" alt="Jhair Kelvis Ayllon Hermandez" onerror="this.style.display='none'">
+          <span class="r-num-badge mono">03</span>
+        </div>
+        <div class="r-info">
+          <h4>Jhair Kelvis Ayllon Hermandez</h4>
+          <span class="r-role">Lic. Psicología — vecino del anexo Buenos Aires</span>
+        </div>
+        <span class="r-tag">Titular</span>
+      </div>
+      <div class="regidor-row">
+        <div class="r-avatar">
+          <img src="imagen/regidores/regidor-04.jpeg" alt="Esther Miriam Martinez Tasayco" onerror="this.style.display='none'">
+          <span class="r-num-badge mono">04</span>
+        </div>
+        <div class="r-info">
+          <h4>Esther Miriam Martinez Tasayco</h4>
+          <span class="r-role">Abogada — vecina del Jr. San Martín</span>
+        </div>
+        <span class="r-tag">Titular</span>
+      </div>
+      <div class="regidor-row">
+        <div class="r-avatar">
+          <img src="imagen/regidores/regidor-05.jpeg" alt="Josue Santos Castillo Laupa" onerror="this.style.display='none'">
+          <span class="r-num-badge mono">05</span>
+        </div>
+        <div class="r-info">
+          <h4>Josue Santos Castillo Laupa</h4>
+          <span class="r-role">Estudiante — vecino del Jr. Junín</span>
+        </div>
+        <span class="r-tag">Titular</span>
+      </div>
+      <div class="regidor-row">
+        <div class="r-avatar">
+          <img src="imagen/regidores/regidor-06.jpeg" alt="Rosa Maribel Tadeo Valerio" onerror="this.style.display='none'">
+          <span class="r-num-badge mono">06</span>
+        </div>
+        <div class="r-info">
+          <h4>Rosa Maribel Tadeo Valerio</h4>
+          <span class="r-role">Estudiante — vecina del Jr. San Martín</span>
+        </div>
+        <span class="r-tag">Titular</span>
+      </div>
+      <div class="regidor-row accesitario">
+        <div class="r-avatar">
+          <img src="imagen/regidores/regidor-07.jpeg" alt="Juan Vicente Cárdenas" onerror="this.style.display='none'">
+          <span class="r-num-badge mono">07</span>
+        </div>
+        <div class="r-info">
+          <h4>Juan Vicente Cárdenas</h4>
+          <span class="r-role">Estudiante — vecino del distrito de Quilmaná</span>
+        </div>
+        <span class="r-tag">Accesitario</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="agenda">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="kicker">Agenda de campaña</span>
+        <h2>Próximas actividades abiertas al vecino.</h2>
+      </div>
+      <p>Todas las actividades son de entrada libre. Confirma tu asistencia para recibir recordatorio.</p>
+    </div>
+    <div class="agenda-list reveal">
+      <div class="agenda-item">
+        <span class="date mono">02 AGO</span>
+        <div><h4>Gran Caminata al anexo Los Angeles</h4><span class="place">Punto de encuentro: Jr. Arequipa 3ra cuadra (Base central partidario), 3:30 p.m.</span></div>
+        <a href="#voluntariado" class="go">Finalizado</a>
+      </div>
+      <div class="agenda-item">
+        <span class="date mono">09 AGO</span>
+        <div><h4>Gran Caminata hacia los anexos La Huerta y Buenos Aires</h4><span class="place">Punto de encuentro: Jr. Arequipa 3ra cuadra (Base central partidario), 1:30 p.m.</span></div>
+        <a href="#voluntariado" class="go">Finalizado</a>
+      </div>
+      <div class="agenda-item">
+        <span class="date mono">16 AGO</span>
+        <div><h4>Gran Caravana Podemos Perú con tu amiga Cloti</h4><span class="place">Punto de encuentro: Jr. Arequipa 3ra cuadra (Base central partidario), 1:00 p.m.</span><span class="place">Se recorrerá los anexos de Cinco Esquinas, El Tigre, Santa Luisa, Angola, San Francisco, Granados y Miraflores</span></div>
+        <a href="#voluntariado" class="go">Confirmar →</a>
+      </div>
+      <div class="agenda-item">
+        <span class="date mono">29 AGO</span>
+        <div><h4>Gran Actividad Pro Fondos para la campaña politica</h4><span class="place">Punto de apoyo en la Base Central del Partido, sito Jr. Arequipa 3ra cuadra.</span></div>
+        <a href="#voluntariado" class="go">Confirmar →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="noticias" id="noticias">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="kicker">Actualidad</span>
+        <h2>Noticias de la campaña.</h2>
+      </div>
+      <div style="display:flex; align-items:flex-end; gap:24px; flex-wrap:wrap;">
+        <p style="margin:0;">Lo último de nuestros recorridos, cabildos y actividad en el distrito.</p>
+        <div class="noticias-arrows">
+          <button class="noticias-nav-btn" id="noticiasPrev" aria-label="Noticia anterior">‹</button>
+          <button class="noticias-nav-btn" id="noticiasNext" aria-label="Noticia siguiente">›</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="noticias-carousel reveal">
+      <div class="noticias-track" id="noticiasTrack">
+        <div class="noticia-card">
+          <span class="noticia-date mono">02 AGO 2026</span>
+          <h3>Cloti llegó al anexo Los Ángeles con la Gran Caminata</h3>
+          <p>Decenas de vecinos se sumaron al recorrido para escuchar propuestas de agua y seguridad para la zona alta.</p>
+          <a href="noticias/noticia-01-caminata-los-angeles.html" target="_blank" rel="noopener noreferrer" class="noticia-link">Leer más →</a>
+        </div>
+        <div class="noticia-card">
+          <span class="noticia-date mono">09 AGO 2026</span>
+          <h3>Caminata hacia La Huerta y Buenos Aires reunió a la comunidad</h3>
+          <p>El equipo técnico presentó los avances del plan de pistas y veredas para los anexos del sur del distrito.</p>
+          <a href="noticias/noticia-02-caminata-la-huerta.html" target="_blank" rel="noopener noreferrer" class="noticia-link">Leer más →</a>
+        </div>
+        <div class="noticia-card">
+          <span class="noticia-date mono">16 AGO 2026</span>
+          <h3>Se viene la Gran Caravana Podemos Perú</h3>
+          <p>Recorrerá Cinco Esquinas, El Tigre, Santa Luisa, Angola, San Francisco, Granados y Miraflores. Todos están invitados.</p>
+          <a href="noticias/noticia-03-caravana.html" target="_blank" rel="noopener noreferrer" class="noticia-link">Leer más →</a>
+        </div>
+        <div class="noticia-card">
+          <span class="noticia-date mono">29 AGO 2026</span>
+          <h3>Gran actividad pro fondos para ayudar a la campaña</h3>
+          <p>Se ha programado una actividad pro fondos a fin de colaborar con la campaña politica, el cual se invita a todos los simpatizantes de nuestra lidereza.</p>
+          <a href="noticias/noticia-04-actividad.html" target="_blank" rel="noopener noreferrer" class="noticia-link">Leer más →</a>
+        </div>
+      </div>
+      <div class="noticias-dots" id="noticiasDots"></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" id="voluntariado">
+  <div class="wrap">
+    <h2 class="reveal">Quilmana no cambia solo, cambia si nos organizamos.</h2>
+    <p class="reveal">Súmate como voluntario en tu zona: reparto de material, apoyo en cabildos o coordinación vecinal. Completa el formulario y te contactamos por WhatsApp.</p>
+
+    <form class="vol-form reveal" id="volForm">
+      <div class="field">
+        <label for="volNombre">Nombre completo</label>
+        <input type="text" id="volNombre" name="volNombre" placeholder="Ej. María Torres" required>
+      </div>
+      <div class="field">
+        <label for="volZona">Anexo / zona donde vives</label>
+        <input type="text" id="volZona" name="volZona" placeholder="Ej. Los Ángeles, Buenos Aires..." required>
+      </div>
+      <div class="field">
+        <label for="volApoyo">¿Cómo quieres apoyar?</label>
+        <select id="volApoyo" name="volApoyo" required>
+          <option value="" disabled selected>Selecciona una opción</option>
+          <option value="Reparto de material">Reparto de material</option>
+          <option value="Apoyo en cabildos">Apoyo en reuniones</option>
+          <option value="Coordinación vecinal">Coordinación vecinal</option>
+          <option value="Personero">Personero</option>
+          <option value="Otro">Otro</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary">Quiero ser voluntario</button>
+      <p class="vol-note">Al enviar, se abrirá WhatsApp con tus datos listos para enviar.</p>
+    </form>
+  </div>
+</section>
+
+<script>
+  document.getElementById('volForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const nombre = document.getElementById('volNombre').value.trim();
+    const zona = document.getElementById('volZona').value.trim();
+    const apoyo = document.getElementById('volApoyo').value;
+    const numeroWhatsapp = '51935915489'; // Reemplazar por el número real, con código de país, sin +, espacios ni guiones
+
+    const mensaje =
+`Hola, quiero ser voluntario/a con Cloti Vicente 🙌
+Nombre: ${nombre}
+Zona / anexo: ${zona}
+Cómo quiero apoyar: ${apoyo}`;
+
+    const url = `https://wa.me/${numeroWhatsapp}?text=${encodeURIComponent(mensaje)}`;
+    window.open(url, '_blank');
+  });
+</script>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="brand" style="color:#F6F4EF;">
+          <div class="mark">
+          <!--<span class="mark" style="background:rgba(246,244,239,0.15);"><svg viewBox="0 0 24 24" fill="none" stroke="#F26E1D" stroke-width="2"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></span>-->
+          <img src="imagen/Logo_Podemos_Perú.ico" alt="">
+          </div>
+          Clotilde Vicente
+        </div>
+        <p>Partido Podemos Perú — Candidata a la Alcaldía del distrito de Quilmaná, Elecciones Regionales y Municipales 2026.</p>
+      </div>
+      <div>
+        <h5>Recorrer</h5>
+        <div class="foot-links">
+          <a href="#propuestas">Plan de Gobierno</a>
+          <a href="#distrito">El distrito</a>
+          <a href="#candidato">Sobre Cloti</a>
+          <a href="#agenda">Agenda</a>
+          <a href="#noticias">Noticias</a>
+        </div>
+      </div>
+      <div>
+        <h5>Contacto</h5>
+        <div class="foot-links">
+          <a href="mailto:contactoquilmana@podemosperu.pe">contactoquilmana@podemosperu.pe</a>
+          <a href="tel:+51935915489">+51 935 915 489</a>
+          <a target="_blank" href="https://www.facebook.com/p/Cloti-Vicente-61566122251941/">Facebook</a>
+          <a target="_blank" href="https://www.tiktok.com/@cloti.vicente?_r=1&_t=ZS-98plOi9hTID">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Podemos Perú · Quilmaná</span>
+      <span>Diseño de campaña — Equipo Técnico | Sistemas e Informática</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // mobile menu closes on link click
+  document.querySelectorAll('.mobile-panel a').forEach(a=>{
+    a.addEventListener('click', ()=>document.getElementById('mp').classList.remove('open'));
+  });
+
+  // scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.12});
+  revealEls.forEach(el=>io.observe(el));
+
+  // map <-> list sync
+  const pins = document.querySelectorAll('.pin');
+  const items = document.querySelectorAll('.map-item');
+  function activate(i){
+    pins.forEach(p=>p.classList.toggle('active', p.dataset.i===String(i)));
+    items.forEach(it=>it.classList.toggle('active', it.dataset.i===String(i)));
+  }
+  pins.forEach(p=>{
+    p.addEventListener('mouseenter', ()=>activate(p.dataset.i));
+    p.addEventListener('click', ()=>activate(p.dataset.i));
+  });
+  items.forEach(it=>{
+    it.addEventListener('click', ()=>activate(it.dataset.i));
+    it.addEventListener('mouseenter', ()=>activate(it.dataset.i));
+  });
+
+  // ---------- CARRUSEL MANUAL DE NOTICIAS ----------
+  const ntTrack = document.getElementById('noticiasTrack');
+  const ntPrev = document.getElementById('noticiasPrev');
+  const ntNext = document.getElementById('noticiasNext');
+  const ntDotsWrap = document.getElementById('noticiasDots');
+  const ntCards = Array.from(ntTrack.children);
+
+  // Genera un punto por cada tarjeta
+  ntCards.forEach((card, i)=>{
+    const dot = document.createElement('button');
+    if(i===0) dot.classList.add('active');
+    dot.setAttribute('aria-label', `Ir a la noticia ${i+1}`);
+    dot.addEventListener('click', ()=> ntTrack.scrollTo({left: card.offsetLeft - ntTrack.offsetLeft, behavior:'smooth'}));
+    ntDotsWrap.appendChild(dot);
+  });
+  const ntDots = Array.from(ntDotsWrap.children);
+
+  function ntUpdateUI(){
+    const max = ntTrack.scrollWidth - ntTrack.clientWidth - 4;
+    ntPrev.disabled = ntTrack.scrollLeft <= 4;
+    ntNext.disabled = ntTrack.scrollLeft >= max;
+
+    let closest = 0, closestDist = Infinity;
+    ntCards.forEach((card, i)=>{
+      const dist = Math.abs(card.offsetLeft - ntTrack.offsetLeft - ntTrack.scrollLeft);
+      if(dist < closestDist){ closestDist = dist; closest = i; }
+    });
+    ntDots.forEach((d,i)=> d.classList.toggle('active', i===closest));
+  }
+
+  function ntStep(dir){
+    const cardWidth = ntCards[0].getBoundingClientRect().width + 24; // 24 = gap
+    ntTrack.scrollBy({left: dir*cardWidth, behavior:'smooth'});
+  }
+  ntNext.addEventListener('click', ()=> ntStep(1));
+  ntPrev.addEventListener('click', ()=> ntStep(-1));
+  ntTrack.addEventListener('scroll', ()=> requestAnimationFrame(ntUpdateUI));
+  window.addEventListener('resize', ntUpdateUI);
+
+  // Arrastrar con el mouse en escritorio
+  let ntDown=false, ntStartX=0, ntStartScroll=0;
+  ntTrack.addEventListener('mousedown', e=>{
+    ntDown=true; ntTrack.classList.add('dragging');
+    ntStartX = e.pageX; ntStartScroll = ntTrack.scrollLeft;
+  });
+  window.addEventListener('mouseup', ()=>{ ntDown=false; ntTrack.classList.remove('dragging'); ntUpdateUI(); });
+  window.addEventListener('mousemove', e=>{
+    if(!ntDown) return;
+    e.preventDefault();
+    ntTrack.scrollLeft = ntStartScroll - (e.pageX - ntStartX);
+  });
+
+  ntUpdateUI();
+
+  // ---------- PANTALLA DE CARGA / INTRODUCCIÓN ----------
+  const tiempoMinimo = 900; // milisegundos mínimos que se muestra la pantalla de carga
+  const inicio = Date.now();
+  window.addEventListener('load', ()=>{
+    const restante = Math.max(0, tiempoMinimo - (Date.now() - inicio));
+    setTimeout(()=>{
+      document.getElementById('preloader').classList.add('hide');
+      document.body.classList.add('loaded');
+    }, restante);
+  });
+  // Red de seguridad: si por algún motivo 'load' no dispara, se quita igual a los 5s
+  setTimeout(()=>{
+    document.getElementById('preloader').classList.add('hide');
+    document.body.classList.add('loaded');
+  }, 5000);
+</script>
+
+</body>
+</html>
